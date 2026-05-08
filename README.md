@@ -1,3 +1,10 @@
 # senai-versoes-colaboradores
 
-nome de exmeplo
+readme de exemplo
+
+
+
+lembrei do comando: git commit
+
+
+
