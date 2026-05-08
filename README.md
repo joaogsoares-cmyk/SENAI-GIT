@@ -1,3 +1,6 @@
-# senai-versoes-colaboradores
+#### \# senai-versoes-colaboradores
 
-nome de exmeplo
+nome de exemplo
+
+lembrei do comando: git status
+
